@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — Qadam</title>
+  <meta name="description" content="Secure checkout.">
+  <meta name="theme-color" content="#14110f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314110f'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='36' text-anchor='middle' fill='%23c9965f'%3EQ%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-head"><div class="wrap">
+      <div class="crumbs"><a href="cart.html">Bag</a> / Checkout</div>
+      <h1>Check<em>out</em></h1>
+    </div></section>
+    <div class="wrap two-col">
+      <form class="form" id="checkoutForm" novalidate>
+        <h3><span class="step-n">01</span>Contact</h3>
+        <div class="form-row">
+          <div class="input"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" placeholder="Ali Raza"><span class="err"></span></div>
+          <div class="input"><label for="phone">Mobile</label><input id="phone" name="phone" autocomplete="tel" placeholder="0300-1234567"><span class="err"></span></div>
+        </div>
+        <div class="input"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="ali@example.com"><span class="err"></span></div>
+
+        <h3><span class="step-n">02</span>Delivery</h3>
+        <div class="input"><label for="address">Street address</label><input id="address" name="address" autocomplete="street-address" placeholder="House 12, Street 4, Gulberg III"><span class="err"></span></div>
+        <div class="form-row">
+          <div class="input"><label for="city">City</label>
+            <select id="city" name="city"><option value="">Select city</option><option>Lahore</option><option>Karachi</option><option>Islamabad</option><option>Rawalpindi</option><option>Faisalabad</option><option>Multan</option><option>Peshawar</option><option>Sialkot</option></select>
+            <span class="err"></span></div>
+          <div class="input"><label for="notes">Delivery notes (optional)</label><input id="notes" name="notes" placeholder="Gate code, landmark…"></div>
+        </div>
+
+        <h3><span class="step-n">03</span>Payment</h3>
+        <div class="pay-options">
+          <label class="pay"><input type="radio" name="payment" value="cod" checked><div><strong>Cash on delivery</strong><small>Pay when your pair arrives.</small></div></label>
+          <label class="pay"><input type="radio" name="payment" value="card"><div><strong>Debit / credit card</strong><small>Simulated payment. No card details are collected.</small></div></label>
+        </div>
+        <div class="demo-flag">This is a demo store for a university AWS project. Please use dummy details. No real orders or payments are processed.</div>
+        <button class="btn btn-solid btn-block" id="placeBtn" type="submit">Place order <span class="arrow">→</span></button>
+      </form>
+      <aside class="summary" id="checkoutSummary"></aside>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

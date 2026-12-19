@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmed — Qadam</title>
+  <meta name="description" content="Your Qadam order is confirmed.">
+  <meta name="theme-color" content="#14110f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314110f'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='36' text-anchor='middle' fill='%23c9965f'%3EQ%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="confirmation">
+  <div id="site-header"></div>
+
+  <main id="confirmWrap">
+    <section class="confirm wrap">
+      <div class="seal reveal">قدم</div>
+      <span class="eyebrow">Order confirmed</span>
+      <h1 style="margin-top:18px">Shukriya, <em id="confName">friend</em>.</h1>
+      <p class="lead">Your pair is now with our workshop. It will be finished, inspected and boxed by hand before it starts its journey to you.</p>
+    </section>
+    <div class="wrap"><div class="order-card" id="orderCard"></div></div>
+    <div style="text-align:center;margin:-90px 0 140px"><a class="btn btn-solid" href="shop.html">Continue shopping <span class="arrow">→</span></a></div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
