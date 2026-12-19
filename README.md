@@ -41,9 +41,9 @@ python3 -m http.server 8000
 ## Deploy on AWS EC2 (Ubuntu + Apache)
 ```bash
 sudo apt update && sudo apt install apache2 git -y
-cd /tmp && git clone https://github.com/<your-username>/qadam.git
+cd /tmp && git clone https://github.com/Saif-Hashmi/Qadam-Store.git
 sudo rm -rf /var/www/html/*
-sudo cp -r /tmp/qadam/* /var/www/html/
+sudo cp -r /tmp/Qadam-Store/* /var/www/html/
 sudo systemctl restart apache2
 # open http://<EC2-public-IP>
 ```
