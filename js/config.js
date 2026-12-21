@@ -10,7 +10,7 @@
 
    Keep the trailing slash.
    ========================================================= */
-const IMAGE_BASE_URL = "images/";
+const IMAGE_BASE_URL = "https://qadam-store-assets-saif.s3.ap-southeast-2.amazonaws.com/images/";
 
 const STORE = {
   name: "Qadam",
